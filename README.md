@@ -49,4 +49,4 @@ After finishing the model, click Design > Drawing > From Design. Set Standard to
 <img width="700" height="500" alt="Screenshot 2026-12-04 151820" src="https://github.com/user-attachments/assets/0abb054b-d872-4828-b9c5-d2320b0c0bd8" />
 
 ## RESULT:
-Thus, 3D model is created from orthographic projection.
+Thus, 3D model is created from orthographic projection .
